@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Mobile Junction — Mobile Phone Shop, Tower Chowk, Darbhanga | Buy Mobiles Online</title>
+<meta name="description" content="New Mobile Junction, Tower Chowk, Darbhanga — Samsung, Vivo, Oppo, Realme, Redmi, Itel mobiles aur accessories. Order WhatsApp par karein. 4.7 star rated, since 2009.">
+<style>
+:root{--bg:#f6f7fb;--ink:#101828;--muted:#5b6472;--line:#e4e7ee;--accent:#e91e63;--accent2:#c2185b;--headbg:#0b1f3a;--headtext:#ffffff;--radius:14px;--bodyfont:'Segoe UI',system-ui,-apple-system,sans-serif;--displayfont:'Segoe UI',system-ui,-apple-system,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.topbar{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headtext);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.brand{font-family:var(--displayfont);font-size:20px;font-weight:800;letter-spacing:.3px}
+.brand small{display:block;font-family:var(--bodyfont);font-size:11px;font-weight:500;opacity:.8;letter-spacing:.5px}
+.topbtns{display:flex;gap:8px;align-items:center}
+.callbtn{background:var(--accent);color:#fff;padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px}
+.cartbtn{position:relative;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;cursor:pointer}
+.cartcount{position:absolute;top:-8px;right:-8px;background:#e11d48;color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero img.heroimg{width:100%;height:340px;object-fit:cover}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px}
+.hero h1{font-family:var(--displayfont);font-size:32px;line-height:1.15;margin:6px 0}
+.hero p.sub{font-size:15px;opacity:.95;max-width:560px}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:20px;font-size:13px;font-weight:600}
+.openbadge{display:inline-block;background:#16a34a;color:#fff;font-weight:800;font-size:13px;padding:6px 12px;border-radius:20px;margin-top:4px}
+.openbadge.closed{background:#dc2626}
+.herobtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:var(--radius);font-weight:800;font-size:15px;text-align:center}
+.btn-wa{background:#25D366;color:#fff}
+.btn-call{background:#fff;color:var(--ink)}
+.notice{background:#fff7ed;border-left:5px solid #f59e0b;color:#7c2d12;padding:12px 16px;margin:14px 16px;border-radius:8px;font-size:14px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 16px 120px}
+.sec{margin-top:30px}
+.sec h2{font-family:var(--displayfont);font-size:24px;margin-bottom:4px}
+.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{border:1.5px solid var(--line);background:#fff;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .imgwrap{position:relative}
+.card img{width:100%;height:170px;object-fit:cover}
+.sampletag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.card .body{padding:12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15px;line-height:1.3}
+.card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
+.price{font-size:18px;font-weight:800;color:var(--accent2)}
+.price small{display:block;font-size:11px;color:#b45309;font-weight:600}
+.addbtn{margin-top:auto;background:var(--accent);color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn.incart{background:#16a34a}
+.qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
+.qtyrow.show{display:flex}
+.qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
+.qtyrow span{font-weight:800;font-size:16px}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
+.trust .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.trust .t b{display:block;font-size:15px;margin-bottom:4px}
+.trust .t span{font-size:13px;color:var(--muted)}
+table.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+table.hours td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:15px}
+table.hours tr:last-child td{border-bottom:0}
+table.hours tr.today td{background:#fef3c7;font-weight:800}
+table.hours tr.today td:last-child::after{content:"  \2022  Aaj";color:#b45309;font-size:12px}
+.contact{background:var(--headbg);color:var(--headtext);border-radius:var(--radius);padding:20px}
+.contact h2{color:#fff}
+.contact p{margin:6px 0;font-size:15px}
+.contact .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.review{background:#fff;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:16px;margin-bottom:12px}
+.review p{font-size:15px;font-style:italic}
+.review small{color:var(--muted)}
+form.enq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+form.enq label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
+form.enq input,form.enq textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit}
+form.enq button{margin-top:14px;background:#25D366;color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+footer{background:#111827;color:#cbd5e1;text-align:center;padding:22px 16px 130px;font-size:13.5px;line-height:1.7}
+footer b{color:#fff}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--accent);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+.cartbar.show{display:flex}
+.cartbar .tot{font-weight:800;font-size:17px}
+.cartbar .tot small{display:block;font-size:12px;color:var(--muted);font-weight:600}
+.viewcart{background:var(--accent);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.drawer{position:fixed;inset:0;z-index:70;display:none}
+.drawer.show{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
+.drawer h2{font-size:20px;margin-bottom:4px}
+.citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.citem img{width:64px;height:64px;object-fit:cover;border-radius:8px}
+.citem .ci{flex:1}
+.citem .ci b{font-size:14.5px}
+.citem .ci span{display:block;font-size:13px;color:var(--muted)}
+.citem .cq{display:flex;align-items:center;gap:8px}
+.citem .cq button{width:30px;height:30px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-weight:800;cursor:pointer}
+.citem .rm{background:none;border:0;color:#dc2626;font-size:13px;font-weight:700;cursor:pointer}
+.dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0}
+.dnote{font-size:13px;color:var(--muted);margin-bottom:10px}
+.orderbtn{background:#25D366;color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
+.closebtn{background:#f1f5f9;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">New Mobile Junction<small>Tower Chowk, Darbhanga</small></div>
+  <div class="topbtns">
+    <a class="callbtn" href="tel:+919606113055">&#9742; Call</a>
+    <button class="cartbtn" onclick="openDrawer()">&#128722; Cart <span class="cartcount" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="heroimg" src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&q=80" alt="New Mobile Junction">
+  <div class="overlay">
+    <div class="pillrow"><span class="pill">&#11088; 4.7 ★ (35 ratings)</span><span class="pill">Since 2009 • 17 Years</span><span class="pill">Samsung • Vivo • Oppo • Realme • Itel</span></div>
+    <h1>Latest Smartphones at Best Price</h1>
+    <p class="sub">Darbhanga ka bharosemand mobile shop — Samsung, Vivo, Oppo, Realme, Redmi aur Itel mobiles, earbuds, smartwatch aur accessories. Ghar baithe order karein, WhatsApp par confirm karein.</p>
+    <span class="openbadge" id="openBadge">...</span>
+    <div class="herobtns">
+      <a class="btn btn-wa" href="https://wa.me/919606113055?text=Namaste!%20Main%20New%20Mobile%20Junction%20ki%20website%20se%20enquiry%20karna%20chahta%2Fchahti%20hoon.">WhatsApp par Order Karein</a>
+      <a class="btn btn-call" href="tel:+919606113055">&#9742; +91 96061 13055</a>
+    </div>
+  </div>
+</section>
+
+<div class="notice"><b>&#9888;&#65039; Demo website:</b> Is site par dikh rahi product photos aur prices <b>SAMPLE</b> hain — dukaan ka asli stock aur sahi rate WhatsApp par confirm karein. Ye demo Web Wala ne New Mobile Junction ke liye banayi hai.</div>
+
+<div class="wrap">
+  <section class="sec">
+    <h2>🛍️ Products — Order Karein</h2>
+    <p class="lead">Pasand aaye product ko cart mein daalein, phir <b>Order on WhatsApp</b> dabayein — aapka order seedha dukaan ke WhatsApp par pahunch jayega. Har price ke neeche <b>sample price</b> likha hai.</p>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="sec">
+    <h2>⭐ Kyun New Mobile Junction se khareedein?</h2>
+    <p class="lead">2009 se Darbhanga ke logon ka bharosa — genuine bill, sahi rate aur har phone par warranty.</p>
+    <div class="trust"><div class="t"><b>🛡️ 1 Year Warranty</b><span>Har smartphone par brand warranty</span></div><div class="t"><b>💳 Easy EMI</b><span>0% down payment EMI available</span></div><div class="t"><b>🚚 Fast Delivery</b><span>Darbhanga mein quick delivery</span></div><div class="t"><b>🧾 Genuine Bill</b><span>Har purchase par GST bill</span></div></div>
+  </section>
+
+  
+
+  <section class="sec">
+    <h2>&#128337; Dukaan ka Timing</h2>
+    <p class="lead">Dukaan hafte ke saaton din khulti hai. Aaj Monday hai — aaj ka timing highlight kiya gaya hai.</p>
+    <table class="hours" id="hoursTable"><tr><td>Monday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Tuesday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Wednesday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Thursday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Friday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Saturday</td><td>9:00 AM – 10:00 PM</td></tr><tr><td>Sunday</td><td>9:00 AM – 10:00 PM</td></tr></table>
+  </section>
+
+  <section class="sec">
+    <h2>&#9993;&#65039; Enquiry Bhejein</h2>
+    <p class="lead">Koi sawaal ho ya kisi product ka rate jaanna ho — naam aur message likhein, WhatsApp par bhej dein.</p>
+    <form class="enq" onsubmit="return sendEnquiry(event)">
+      <label>Aapka Naam</label>
+      <input id="enqName" type="text" placeholder="Apna naam likhein" required>
+      <label>Message</label>
+      <textarea id="enqMsg" rows="3" placeholder="Jaise: Vivo Y20 ka aaj ka rate kya hai?" required></textarea>
+      <button type="submit">WhatsApp par Enquiry Bhejein</button>
+    </form>
+  </section>
+
+  <section class="sec contact">
+    <h2>&#128205; Visit Karein / Sampark Karein</h2>
+    <p><b>Address:</b> Near Tower Chowk, Opposite Vijay Hotel, Bhagat Singh Chowk, Tower Chowk, Darbhanga – 846004 (Bihar)</p>
+    <p><b>Phone / WhatsApp:</b> +91 96061 13055</p>
+    <p><b>Rating:</b> 4.7 ★ (35 ratings)</p>
+    <div class="btns">
+      <a class="btn btn-wa" href="https://wa.me/919606113055?text=Namaste!%20Main%20New%20Mobile%20Junction%20ki%20website%20se%20enquiry%20karna%20chahta%2Fchahti%20hoon.">WhatsApp Karein</a>
+      <a class="btn btn-call" href="tel:+919606113055">Call Karein</a>
+      <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&query=New+Mobile+Junction+Tower+Chowk+Darbhanga" target="_blank" rel="noopener">Get Directions &rarr;</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <b>New Mobile Junction</b> — Tower Chowk, Darbhanga<br>
+  Free demo website &middot; <b>Web Wala</b> — pasand aaye to yahi design aapki apni website ban sakti hai.<br>
+  Product photos aur prices sample hain; asli rate WhatsApp par confirm karein.
+</footer>
+
+<div class="cartbar" id="cartBar">
+  <div class="tot"><span id="cartBarTotal">&#8377;0</span><small id="cartBarCount">0 items</small></div>
+  <button class="viewcart" onclick="openDrawer()">Cart Dekhein &rarr;</button>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="scrim" onclick="closeDrawer()"></div>
+  <div class="panel">
+    <h2>&#128722; Aapka Cart</h2>
+    <p class="dnote">Order WhatsApp par jayega — dukaan se rate aur delivery confirm hogi.</p>
+    <div id="cartItems"></div>
+    <div class="dtotal"><span>Total (sample prices)</span><span id="cartTotal">&#8377;0</span></div>
+    <label style="font-weight:700;font-size:14px">Aapka Naam</label>
+    <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
+    <button class="orderbtn" onclick="orderWhatsApp()">&#128241; Order on WhatsApp</button>
+    <button class="closebtn" onclick="closeDrawer()">Aur Products Dekhein</button>
+  </div>
+</div>
+
+<script>
+var WA='919606113055';
+var PRODUCTS=[{"id": 1, "name": "Vivo Y20 (4GB RAM, 64GB)", "cat": "Smartphones", "spec": "4GB RAM | 64GB Storage | 5000mAh Battery", "price": 9499, "img": "photo-1598327105666-5b89351aff97"}, {"id": 2, "name": "Vivo V7+ (64GB)", "cat": "Smartphones", "spec": "64GB Storage | FullView Display | Selfie Camera", "price": 12999, "img": "photo-1592750475338-74b7b21085ab"}, {"id": 3, "name": "Vivo Y55L (16GB)", "cat": "Smartphones", "spec": "16GB Storage | Dual SIM | Long Battery", "price": 7999, "img": "photo-1511707171634-5f897ff02aa9"}, {"id": 4, "name": "Vivo Y27L (16GB)", "cat": "Smartphones", "spec": "16GB Storage | Sleek Design | Dual SIM", "price": 8499, "img": "photo-1601784551446-20c9e07cdbdb"}, {"id": 5, "name": "Itel A60s Smartphone", "cat": "Smartphones", "spec": "Budget Smartphone | Big Display | 4G", "price": 6499, "img": "photo-1585060544812-6b45742d762f"}, {"id": 6, "name": "Samsung Galaxy M14 5G", "cat": "Smartphones", "spec": "5G | 6000mAh Battery | 50MP Camera", "price": 13499, "img": "photo-1598327105666-5b89351aff97"}, {"id": 7, "name": "Redmi 13C (4GB, 128GB)", "cat": "Smartphones", "spec": "4GB RAM | 128GB Storage | 50MP Camera", "price": 8999, "img": "photo-1592750475338-74b7b21085ab"}, {"id": 8, "name": "Realme Narzo N53", "cat": "Smartphones", "spec": "33W Fast Charging | Slim Design | 50MP Camera", "price": 9999, "img": "photo-1601784551446-20c9e07cdbdb"}, {"id": 9, "name": "Wireless Earbuds (TWS)", "cat": "Audio", "spec": "Bluetooth 5.3 | Deep Bass | Charging Case", "price": 1299, "img": "photo-1590658268037-6bf12165a8df"}, {"id": 10, "name": "Bluetooth Headphones", "cat": "Audio", "spec": "Over-Ear | 40H Playtime | Mic", "price": 1799, "img": "photo-1505740420928-5e560c06d30e"}, {"id": 11, "name": "Smartwatch (Bluetooth Calling)", "cat": "Smartwatches", "spec": "1.85\" Display | BT Calling | Health Tracking", "price": 1999, "img": "photo-1546868871-7041f2a55e12"}, {"id": 12, "name": "Power Bank 10000mAh", "cat": "Accessories", "spec": "Fast Charging | Dual USB | LED Indicator", "price": 999, "img": "photo-1585060544812-6b45742d762f"}, {"id": 13, "name": "25W Fast Charger + Cable", "cat": "Accessories", "spec": "Type-C | Fast Charging | 1m Cable", "price": 499, "img": "photo-1590658268037-6bf12165a8df"}, {"id": 14, "name": "Bluetooth Neckband", "cat": "Audio", "spec": "Neckband Style | 20H Playtime | Mic", "price": 899, "img": "photo-1505740420928-5e560c06d30e"}];
+var TIMINGS=[{"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}, {"open": 540, "openLabel": "9:00 AM", "close": 1320, "closeLabel": "10:00 PM"}];
+var cart={};
+var activeCat='All';
+function U(id){return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=800&q=80';}
+function fmt(n){return '₹'+n.toLocaleString('en-IN');}
+function cats(){var s=['All'];PRODUCTS.forEach(function(p){if(s.indexOf(p.cat)<0)s.push(p.cat)});return s;}
+function renderChips(){document.getElementById('chips').innerHTML=cats().map(function(c){return '<button class="chip'+(c===activeCat?' on':'')+'" onclick="setCat(\''+c+'\')">'+c+'</button>'}).join('');}
+function setCat(c){activeCat=c;renderChips();renderGrid();}
+function renderGrid(){
+  var list=PRODUCTS.filter(function(p){return activeCat==='All'||p.cat===activeCat});
+  document.getElementById('grid').innerHTML=list.map(function(p){
+    var q=cart[p.id]||0;
+    return '<div class="card"><div class="imgwrap"><img src="'+U(p.img)+'" alt="'+p.name+'" loading="lazy"><span class="sampletag">Sample photo</span></div><div class="body"><h3>'+p.name+'</h3><div class="spec">'+p.spec+'</div><div class="price">'+fmt(p.price)+'<small>Sample price &mdash; actual price WhatsApp par confirm karein</small></div>'+(q===0?'<button class="addbtn" onclick="addToCart('+p.id+')">Add to Cart</button>':'<button class="addbtn incart" onclick="openDrawer()">&#10003; Cart mein hai &mdash; Dekhein</button>')+'<div class="qtyrow'+(q>0?' show':'')+'"><button onclick="chgQty('+p.id+',-1)">&minus;</button><span>'+q+' in cart</span><button onclick="chgQty('+p.id+',1)">+</button></div></div></div>';
+  }).join('');
+}
+function addToCart(id){cart[id]=(cart[id]||0)+1;syncCart();}
+function chgQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];syncCart();}
+function cartTotals(){var n=0,t=0;for(var id in cart){var p=PRODUCTS.find(function(x){return x.id==id});if(p){n+=cart[id];t+=cart[id]*p.price;}}return{n:n,t:t};}
+function syncCart(){var r=cartTotals();document.getElementById('cartCount').textContent=r.n;document.getElementById('cartBar').classList.toggle('show',r.n>0);document.getElementById('cartBarTotal').textContent=fmt(r.t);document.getElementById('cartBarCount').textContent=r.n+(r.n===1?' item':' items');renderGrid();renderDrawer();}
+function renderDrawer(){
+  var el=document.getElementById('cartItems');
+  var ids=Object.keys(cart);
+  if(!ids.length){el.innerHTML='<p style="color:var(--muted);padding:14px 0">Cart abhi khaali hai — upar se products add karein.</p>';}
+  else{el.innerHTML=ids.map(function(id){var p=PRODUCTS.find(function(x){return x.id==id});var q=cart[id];return '<div class="citem"><img src="'+U(p.img)+'" alt="'+p.name+'"><div class="ci"><b>'+p.name+'</b><span>'+fmt(p.price)+' each &middot; Sample price</span></div><div class="cq"><button onclick="chgQty('+p.id+',-1)">&minus;</button><b>'+q+'</b><button onclick="chgQty('+p.id+',1)">+</button></div><b>'+fmt(p.price*q)+'</b><button class="rm" onclick="chgQty('+p.id+',-999)">Remove</button></div>';}).join('');}
+  document.getElementById('cartTotal').textContent=fmt(cartTotals().t);
+}
+function openDrawer(){renderDrawer();document.getElementById('drawer').classList.add('show');}
+function closeDrawer(){document.getElementById('drawer').classList.remove('show');}
+function orderWhatsApp(){
+  var r=cartTotals();
+  if(!r.n){alert('Pehle cart mein koi product add karein.');return;}
+  var name=document.getElementById('custName').value.trim()||'Customer';
+  var lines=['Namaste! Main New Mobile Junction ki website se order karna chahta/chahti hoon.','','Order:'];
+  for(var id in cart){var p=PRODUCTS.find(function(x){return x.id==id});lines.push('• '+cart[id]+' x '+p.name+' — '+fmt(p.price*cart[id]));}
+  lines.push('','Total (sample prices): '+fmt(r.t),'','Naam: '+name);
+  lines.push('Note: Sample prices hain — sahi rate aur delivery WhatsApp par confirm karein.');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+}
+function sendEnquiry(e){
+  e.preventDefault();
+  var n=document.getElementById('enqName').value.trim();
+  var m=document.getElementById('enqMsg').value.trim();
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Namaste! Main '+n+' hoon. New Mobile Junction se enquiry hai:\n\n'+m),'_blank');
+  return false;
+}
+function tickClock(){
+  var now=new Date();
+  var day=(now.getDay()+6)%7; /* Monday=0 */
+  var mins=now.getHours()*60+now.getMinutes();
+  var rows=document.querySelectorAll('#hoursTable tr');
+  rows.forEach(function(r,i){r.classList.toggle('today',i===day);});
+  var t=TIMINGS[day];
+  var badge=document.getElementById('openBadge');
+  if(t.close===null){
+    if(mins<t.open){badge.textContent='Opens at '+t.openLabel+' today';badge.classList.remove('closed');}
+    else{badge.textContent='Open now • closing time call karke confirm karein';badge.classList.remove('closed');}
+  }else{
+    if(mins>=t.open&&mins<t.close){badge.textContent='Open Now • Closes '+t.closeLabel;badge.classList.remove('closed');}
+    else{badge.textContent='Closed Now • Opens '+t.openLabel;badge.classList.add('closed');}
+  }
+}
+renderChips();renderGrid();tickClock();setInterval(tickClock,60000);
+</script>
+</body>
+</html>
